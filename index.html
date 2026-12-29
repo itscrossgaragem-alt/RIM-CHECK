@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Monitoramento de RIMs</title><link rel="stylesheet" href="./style.css"></head>
+<body><header class="mast"><div class="mast-inner"><div class="brand"><div class="mark">R</div><div><b>Controle de Suprimentos</b><small>CGH Guaraní · Projeto 108</small></div></div><div class="mast-tag">GESTÃO DE DOCUMENTOS</div></div></header>
+<main><section class="intro"><div><div class="eyebrow">4.3 Suprimentos / 4.4.1 RIM</div><h1>Monitoramento de RIMs</h1><p class="muted">Consulta dos números e status publicados pelo painel local.</p></div></section>
+<section class="metrics"><div class="metric"><span>Total</span><strong id="total">—</strong></div><div class="metric pending"><span>Novas</span><strong id="pending">—</strong></div><div class="metric done"><span>Conferidas</span><strong id="checked">—</strong></div></section>
+<section class="panel"><div class="panel-head"><div><h2>RIMs publicadas</h2><p class="muted" id="updated">Carregando dados.</p></div><input class="search" id="search" placeholder="Buscar número ou status" aria-label="Buscar"></div>
+<div class="table-wrap"><table><thead><tr><th>RIM</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+<p class="foot">A atualização depende da publicação do arquivo data.json no repositório.</p></main>
+<script src="./app.js" defer></script></body></html>
