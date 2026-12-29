@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T12:25:03.875Z",
+  "updated": "2026-12-29T14:26:13.542Z",
   "records": [
     {
       "number": "1002",
@@ -1319,7 +1319,7 @@
     {
       "number": "1254",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1255",
@@ -1984,22 +1984,22 @@
     {
       "number": "1385",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1386",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1387",
       "note": "",
-      "status": "Já existente"
+      "status": "Conferida"
     },
     {
       "number": "1388",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1389",
@@ -2009,17 +2009,17 @@
     {
       "number": "1390",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1391",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1392",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1393",
@@ -2039,7 +2039,7 @@
     {
       "number": "1396",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1397",
@@ -2054,7 +2054,7 @@
     {
       "number": "1399",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1400",
@@ -2064,17 +2064,17 @@
     {
       "number": "1401",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1402",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1403",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1404",
@@ -2104,12 +2104,12 @@
     {
       "number": "1409",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1410",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1411",
@@ -2119,17 +2119,17 @@
     {
       "number": "1412",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1413",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1414",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1415",
@@ -2350,6 +2350,21 @@
       "number": "1455",
       "note": "",
       "status": "Já existente"
+    },
+    {
+      "number": "1456",
+      "note": "",
+      "status": "Nova"
+    },
+    {
+      "number": "1457",
+      "note": "",
+      "status": "Nova"
+    },
+    {
+      "number": "1458",
+      "note": "",
+      "status": "Nova"
     }
   ]
 }
