@@ -7,8 +7,7 @@ function render(){
   el('checked').textContent=records.filter(r=>['Conferida','Correta','Incorreta'].includes(r.status)).length;
   el('rows').replaceChildren();
   const filter=el('filter').value;
-  const priority=r=>['Conferida','Correta','Incorreta'].includes(r.status)?0:r.status==='Nova'?1:2;
-  for(const r of records.filter(r=>(r.number+' '+r.status+' '+(r.note||'')).toLowerCase().includes(query)&&(!filter||r.status===filter||(filter==='Conferida'&&['Correta','Incorreta'].includes(r.status)))).sort((a,b)=>priority(a)-priority(b))){
+  for(const r of records.filter(r=>(r.number+' '+r.status+' '+(r.note||'')).toLowerCase().includes(query)&&(!filter||r.status===filter||(filter==='Conferida'&&['Correta','Incorreta'].includes(r.status)))).sort((a,b)=>Number(b.number)-Number(a.number))){
     const tr=document.createElement('tr');
     for(const value of [r.number,r.status,r.note||'—']){const td=document.createElement('td');td.textContent=value;td.style.whiteSpace='pre-wrap';tr.append(td)}
     el('rows').append(tr);
