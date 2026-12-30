@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:26:13.542Z",
+  "updated": "2026-12-30T10:49:31.124Z",
   "records": [
     {
       "number": "1002",
@@ -1824,17 +1824,17 @@
     {
       "number": "1354",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1355",
-      "note": "",
-      "status": "Já existente"
+      "note": "ENTREGUE PARA ELETRICISTA SANDRO",
+      "status": "Correta"
     },
     {
       "number": "1356",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1357",
@@ -1844,22 +1844,22 @@
     {
       "number": "1358",
       "note": "",
-      "status": "Conferida"
+      "status": "Correta"
     },
     {
       "number": "1359",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1360",
-      "note": "",
-      "status": "Já existente"
+      "note": "STATUS ROMPEDOR FOI TROCADO DEVIDO A DEFEITO",
+      "status": "Correta"
     },
     {
       "number": "1361",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1361",
@@ -1869,17 +1869,17 @@
     {
       "number": "1362",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1363",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1364",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1365",
@@ -1899,12 +1899,12 @@
     {
       "number": "1368",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1369",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1370",
@@ -1914,7 +1914,7 @@
     {
       "number": "1371",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1372",
@@ -1959,12 +1959,12 @@
     {
       "number": "1380",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1381",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1382",
@@ -1994,7 +1994,7 @@
     {
       "number": "1387",
       "note": "",
-      "status": "Conferida"
+      "status": "Já existente"
     },
     {
       "number": "1388",
@@ -2024,12 +2024,12 @@
     {
       "number": "1393",
       "note": "",
-      "status": "Conferida"
+      "status": "Correta"
     },
     {
       "number": "1394",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1395",
@@ -2149,12 +2149,12 @@
     {
       "number": "1418",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1419",
       "note": "",
-      "status": "Já existente"
+      "status": "Correta"
     },
     {
       "number": "1420",
@@ -2163,38 +2163,38 @@
     },
     {
       "number": "1421",
-      "note": "",
-      "status": "Já existente"
+      "note": "CHEGOU ENTREGE A WATILA",
+      "status": "Correta"
     },
     {
       "number": "1422",
-      "note": "",
-      "status": "Já existente"
+      "note": "LUVAS FORAM CORTADAS PELO SETOR DE SUPRIMENTO\nFLEXTATIL T9\nLUVA PIGMENTADA E LUVA DE LATEX",
+      "status": "Correta"
     },
     {
       "number": "1422",
-      "note": "",
-      "status": "Já existente"
+      "note": "REVISÃO",
+      "status": "Incorreta"
     },
     {
       "number": "1423",
-      "note": "",
-      "status": "Já existente"
+      "note": "ENTREGA DE ABAFADOR TALABARTE DE AÇO E CARNEIRA PARA CAPACETE DE SOLDA FICARAM PARA A SEMANA DE JANEIRO",
+      "status": "Incorreta"
     },
     {
       "number": "1423",
-      "note": "",
-      "status": "Já existente"
+      "note": "REVISÃO",
+      "status": "Incorreta"
     },
     {
       "number": "1424",
-      "note": "",
-      "status": "Já existente"
+      "note": "VIERAM COM ALGUMAS DIVERGENCIAS MAIS ESTA CORRETA NA NOTA POIS O SETOR DE SUPRIMENTOS CORTOU ALGUMAS COISAS",
+      "status": "Correta"
     },
     {
       "number": "1424",
-      "note": "",
-      "status": "Já existente"
+      "note": "REVISÃO",
+      "status": "Incorreta"
     },
     {
       "number": "1425",
